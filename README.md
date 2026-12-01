@@ -5,5 +5,5 @@ Mohammed Moneer Fathel Alnethary, Óliver Freyr Jónsson
 1. Þar eru 2 lið, rauða og bláá. 
 2. Þegar maður ýttir á takkan (af sínum litt) fær maður +1 stig.
 3. Maður vinnur eftir að kvekja á öll ljósin fyrir ofan takkanum þínum.
-4. Þegar gulli takin í miðjunni er ýttur, gefur það annar hvor leikmanninn á milli -5 til +5.
+4. Þegar gulli takin í miðjunni er ýttur á, gefur það random leikmanninn á milli -5 til +5.
 
