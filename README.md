@@ -46,15 +46,13 @@ Helstu íhlutir:
 
 ## ESP32 og tengingar
 
-*(Setjið mynd af bakhlið kassans með ESP32 og víratengingum.)*
+
 
 ---
 
 # 5. Myndband
 
-Hér er stutt myndband sem sýnir hvernig leikurinn virkar.
 
-*(Setjið YouTube eða GitHub tengil hér.)*
 
 ---
 
@@ -62,7 +60,7 @@ Hér er stutt myndband sem sýnir hvernig leikurinn virkar.
 
 ## SVG
 
-- board.svg
+
 
 <img width="852" height="507" alt="image" src="https://github.com/user-attachments/assets/0dd5e1bb-a31b-41d2-9ac2-3c5ded3e0534" />
 
