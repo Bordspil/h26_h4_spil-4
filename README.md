@@ -33,7 +33,6 @@ Helstu íhlutir:
 - Handahófskenndur bónustakki
 
 
-# 4. Myndefni
 
 ## Pappírsfrumgerð
 
@@ -52,22 +51,12 @@ Helstu íhlutir:
 <img width="1242" height="2208" alt="image" src="https://github.com/user-attachments/assets/c326782d-5415-4f5e-be11-b76e0efbe0ec" />
 
 
-# 5. Myndband
+# Myndband
 
 
-
----
-
-# 6. Hönnunarskrár
-
-## SVG
+# Inkscape mynd
 
 <img width="852" height="507" alt="image" src="https://github.com/user-attachments/assets/0dd5e1bb-a31b-41d2-9ac2-3c5ded3e0534" />
-
-## STL skrár
-
-
-<img width="722" height="436" alt="image" src="https://github.com/user-attachments/assets/827993da-0569-43b3-a763-574acfd1857c" />
 
 
 # Notaðir íhlutir
