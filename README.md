@@ -21,6 +21,7 @@ Við bjuggum til rafrænt tveggja manna borðspil sem notar ESP32, NeoPixel hrin
 # main.py
 
 https://docs.google.com/document/d/1VHJvp8-Dfe-TYza4QpmXR8BkQvpG0FSreUzfmlbEihc/edit?tab=t.0
+(sorry ég get ekki fundið kóðan á micropython)
 
 Helstu íhlutir:
 
@@ -36,19 +37,20 @@ Helstu íhlutir:
 
 ## Pappírsfrumgerð
 
+<img width="1170" height="1560" alt="image" src="https://github.com/user-attachments/assets/966eac7a-380b-4a72-8514-d60c447c3c60" />
 
 
 ## Borðspil og leikmunir
 
 
+<img width="1242" height="2208" alt="image" src="https://github.com/user-attachments/assets/d712c103-03cc-4a15-894a-731e96b83485" />
 
----
+
 
 ## ESP32 og tengingar
 
+<img width="1242" height="2208" alt="image" src="https://github.com/user-attachments/assets/c326782d-5415-4f5e-be11-b76e0efbe0ec" />
 
-
----
 
 # 5. Myndband
 
@@ -60,13 +62,12 @@ Helstu íhlutir:
 
 ## SVG
 
-
-
 <img width="852" height="507" alt="image" src="https://github.com/user-attachments/assets/0dd5e1bb-a31b-41d2-9ac2-3c5ded3e0534" />
-
 
 ## STL skrár
 
+
+<img width="722" height="436" alt="image" src="https://github.com/user-attachments/assets/827993da-0569-43b3-a763-574acfd1857c" />
 
 
 # Notaðir íhlutir
